@@ -1,0 +1,8 @@
+{
+  "network": "bsc",
+  "contractAddress": "0xFE380B6d84E58Bd12407ebF70Be4b6c3d4106C1f",
+  "positionManager": "0x46A15B0b27311cedF172AB29E4f4766fbE7F4364",
+  "deployer": "0x455050727eAed77A72aE1B53328dE5c1CCeb0DBc",
+  "transactionHash": "0x93fa43fa422377be15aeb541a6b32435d6f72ce519f86cc86709c8441fb06431",
+  "timestamp": "2026-04-11T17:49:17.034Z"
+}

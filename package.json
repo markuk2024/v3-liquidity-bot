@@ -1,0 +1,49 @@
+{
+  "name": "v3-liquidity-bot",
+  "version": "2.0.0",
+  "description": "Automated PancakeSwap V3 liquidity management with atomic smart contract rebalancing",
+  "main": "simple_monitor.js",
+  "scripts": {
+    "start": "node simple_monitor.js",
+    "monitor": "node simple_monitor.js",
+    "check": "node check_positions.js",
+    "compile": "node compile-contract.js",
+    "deploy": "node deploy-simple.js",
+    "test": "node test-contract.js",
+    "rebalance": "node smart-rebalance.js"
+  },
+  "keywords": [
+    "pancakeswap",
+    "v3",
+    "liquidity",
+    "defi",
+    "bsc",
+    "smart-contract",
+    "rebalancing",
+    "atomic",
+    "ethereum",
+    "web3"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/markuk2024/v3-liquidity-bot.git"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3",
+    "@uniswap/v3-core": "^1.0.1",
+    "@uniswap/v3-periphery": "^1.4.3",
+    "dotenv": "^17.2.3",
+    "ethers": "^5.8.0"
+  },
+  "devDependencies": {
+    "chai": "^6.2.0",
+    "mocha": "^11.7.4",
+    "sinon": "^21.0.0",
+    "solc": "^0.8.19"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

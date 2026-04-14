@@ -1,0 +1,33 @@
+# Enhanced Auto-Mint Configuration
+# Add these to your .env file to implement smart re-minting rules
+
+# === BASIC CONTROLS ===
+AUTO_REMINT_ENABLED=false                    # Disable auto-mint by default
+AUTO_REMINT_MAX_BNB_MOVE_PCT=0.5             # Stricter: only 0.5% price movement allowed
+AUTO_REMINT_MAX_PER_DAY=3                    # Maximum 3 re-mints per day
+AUTO_REMINT_MIN_HOURS_BETWEEN=4              # Minimum 4 hours between re-mints
+
+# === PROFITABILITY THRESHOLDS ===
+AUTO_REMINT_MIN_FEES_USD=10                  # Only re-mint if $10+ fees available
+AUTO_REMINT_MIN_APR=15                       # Only if APR > 15%
+AUTO_REMINT_MIN_POSITION_AGE_HOURS=6         # Position must be active 6+ hours
+AUTO_REMINT_MIN_EARN_RATE_USD_PER_HOUR=0.5   # Must earn >$0.50/hour
+
+# === MARKET CONDITIONS ===
+AUTO_REMINT_MAX_VOLATILITY_PCT=2             # Skip if >2% price movement in 1 hour
+AUTO_REMINT_MIN_24H_VOLUME_USD=1000000       # Skip if 24h volume < $1M
+AUTO_REMINT_AVOID_TRENDING=true              # Avoid re-minting during strong trends
+
+# === GAS OPTIMIZATION ===
+AUTO_REMINT_MAX_GAS_GWEI=5                   # Skip if gas > 5 Gwei
+AUTO_REMINT_PREFER_OFF_PEAK=true             # Prefer low-traffic hours
+AUTO_REMINT_BATCH_OPERATIONS=true            # Collect fees + re-mint in one tx
+
+# === RISK MANAGEMENT ===
+AUTO_REMINT_KEEP_RESERVE_PCT=50              # Keep 50% tokens as reserve
+AUTO_REMINT_MAX_CONCURRENT_POSITIONS=2        # Max 2 positions at once
+AUTO_REMINT_EMERGENCY_STOP=true              # Stop if balance drops below minimum
+
+# === MONITORING ===
+AUTO_REMINT_TELEGRAM_ALERTS=true             # Send alerts for re-mint actions
+AUTO_REMINT_DETAILED_LOGGING=true            # Detailed logging for analysis
